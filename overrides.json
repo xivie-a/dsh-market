@@ -1378,6 +1378,20 @@
       "labels": [
         "new"
       ]
+    },
+    "dsh-qa-mode": {
+      "title": {
+        "en": "Q&A Mode",
+        "zh": "问答模式"
+      },
+      "description": {
+        "en": "Adds a Q&A agent preset that answers with web search and page fetches instead of a coding toolchain; one small location-context module queries a public IP geolocation service (disable with config.location).",
+        "zh": "新增「问答模式」Agent 预设：只用联网搜索与网页抓取回答问题，不走编码工具链；含一个可关闭的 location-context 模块，会向公共 IP 归属地服务查询（config.location 可关）。"
+      },
+      "category": "skills",
+      "labels": [
+        "new"
+      ]
     }
   }
 }

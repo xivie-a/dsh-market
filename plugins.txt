@@ -113,3 +113,4 @@ dsh-bilibili-plugin
 dsh-bilibili-summary
 @seiuna/dsh-bilibili-plugin
 dsh-watch-together
+dsh-qa-mode
